@@ -25,15 +25,3 @@ To see an example of how it should look go to <https://www.podium.com/chat> and 
 Numbers should have an icon next to them and become clickable like so:
 
 ![image](https://user-images.githubusercontent.com/164033/38442772-9e23e340-39a6-11e8-8661-f342bb72c018.png)
-
-
-# Adding a custom button
-
-Sometimes it's nice to link buttons on the page to a custom button.
-
-After the website widget loads it creates a global object that you can call the `open` method on. This allows you to call it from your own code in any way you want. For a simple implementation you could just use a `onclick` event like so:
-
-```html
-<button onclick="PodiumWebChat.open()">JUST AN EXAMPLE, PLEASE STYLE ME</button>
-```
-**NOTE**: this is meant as an example to build your own Podium custom button, it is unstyled as is.
