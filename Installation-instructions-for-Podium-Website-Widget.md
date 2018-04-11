@@ -2,6 +2,8 @@
 
 # Podium WebChat Installation Instructions
 
+## Step 1: Obtain a `<script>` from us.
+
 In order to put the Podium's Web Chat on your website, add the code below on every page where you'd like to display the Podium Chat Widget.
 
 ```diff
@@ -10,6 +12,8 @@ In order to put the Podium's Web Chat on your website, add the code below on eve
 -   data-api-token="YOUR_API_TOKEN_GOES HERE">
 </script>
 ```
+
+## Step 2: Place script on ever page you want WebChat to show
 
 Copy and paste it right before the closing`</body>` tag.
 
