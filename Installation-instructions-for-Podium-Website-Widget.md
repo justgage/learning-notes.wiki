@@ -4,8 +4,11 @@
 
 In order to put the Podium's Web Chat on your website, add the code below on every page where you'd like to display the Podium Chat Widget.
 
-```html
-<script src="https://connect.podium.com/widget.js" id="podium-widget" data-api-token="c180e3180b829d22d46a01b116a474f7"></script>
+```diff
+<script src="https://connect.podium.com/widget.js"
+   id="podium-widget"
+-   data-api-token="YOUR_API_TOKEN_GOES HERE">
+</script>
 ```
 
 Copy and paste it right before the closing`</body>` tag.
