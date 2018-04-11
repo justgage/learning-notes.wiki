@@ -4,9 +4,9 @@
 
 Sometimes it's nice to launch Podium's webchat from a custom button such as this:
 
-![image](https://user-images.githubusercontent.com/164033/38642784-5b3b4b04-3d98-11e8-9e64-57a58ea54dcd.png)
+![image](https://user-images.githubusercontent.com/164033/38642961-edd1aada-3d98-11e8-9fc1-9767a1d81063.png)
 
-# Word of Warning ⚠️
+# ⚠️ Word of Warning
 
 This is a way to __build your own custom solution__. We recommend that people use our default implementation of the floating bubble that looks like this:
 
