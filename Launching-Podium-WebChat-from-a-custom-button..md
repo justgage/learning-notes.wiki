@@ -2,7 +2,9 @@
 
 # Launching WebChat with a custom button
 
-Sometimes it's nice to link buttons on the page to a custom button.
+Sometimes it's nice to launch Podium's webchat from a custom button such as this:
+
+![image](https://user-images.githubusercontent.com/164033/38642784-5b3b4b04-3d98-11e8-9e64-57a58ea54dcd.png)
 
 # Word of Warning ⚠️
 
