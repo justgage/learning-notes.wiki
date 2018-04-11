@@ -38,3 +38,8 @@ You could make it launch WebChat by adding `PodiumWebChat.open()` like this:
 ⚠️**NOTE**: this is meant as an example to build your own Podium custom button, it is unstyled as is.
 
 After the website Web Chat script loads clicking this button will launch the widget.
+
+
+# Questions 🤔 
+
+Any questions or feedback can be sent to gage@podium.com
