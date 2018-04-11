@@ -13,7 +13,7 @@ In order to put the Podium's Web Chat on your website, add the code below on eve
 </script>
 ```
 
-## Step 2: Place script on ever page you want WebChat to show
+## Step 2: Place script on every page you want WebChat to show
 
 Copy and paste it right before the closing`</body>` tag.
 
