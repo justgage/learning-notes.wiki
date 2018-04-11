@@ -16,6 +16,8 @@ This is a way to __build your own custom solution__. We recommend that people us
 
 However for those that want to add **additional buttons** to their website this API allows they to do that.
 
+# Installation Instructions
+
 ## Step 1: Install the script on your site
 
 If you haven't done this already, look here: https://github.com/justgage/learning-notes/wiki/Installation-instructions-for-Podium-Website-Widget
