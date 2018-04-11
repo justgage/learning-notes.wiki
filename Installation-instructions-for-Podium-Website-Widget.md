@@ -13,6 +13,8 @@ In order to put the Podium's Web Chat on your website, add the code below on eve
 </script>
 ```
 
+We've highlighted this line because the API token is required to have the widget show up on the page. We generally give you this script, latter it will be accessible from the settings page in Podium.
+
 ## Step 2: Place script on every page you want WebChat to show
 
 Copy and paste it right before the closing`</body>` tag.
