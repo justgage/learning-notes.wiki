@@ -11,7 +11,8 @@ Sometimes it's nice to launch Podium's webchat from a custom button such as this
 This is a way to __build your own custom solution__. We recommend that people use our default implementation of the floating bubble that looks like this:
 
 ![image](https://user-images.githubusercontent.com/164033/38442779-a99dc498-39a6-11e8-8942-07665f7185e6.png)
-⚠️**NOTE**: the color and the icon of this bubble are customizable if you talk to us.
+
+**protip**: 👩‍🎨 The color and the icon of this bubble are customizable if you talk to us.
 
 However for those that want to add **additional buttons** to their website this API allows they to do that.
 
