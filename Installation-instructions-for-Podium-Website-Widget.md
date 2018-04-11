@@ -34,3 +34,8 @@ To see an example of how it should look go to <https://www.podium.com/chat> and 
 Numbers should have an icon next to them and become clickable like so:
 
 ![image](https://user-images.githubusercontent.com/164033/38442772-9e23e340-39a6-11e8-8661-f342bb72c018.png)
+
+
+# Questions 🤔 
+
+Any questions or feedback can be sent to gage@podium.com
