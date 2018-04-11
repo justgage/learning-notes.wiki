@@ -3,6 +3,8 @@
 
 ## Step 1: Install the script on your site
 
+If you haven't done this already, look here: https://github.com/justgage/learning-notes/wiki/Installation-instructions-for-Podium-Website-Widget
+
 ## Step 2: Setup button to launch the widget
 
 Sometimes it's nice to link buttons on the page to a custom button.
