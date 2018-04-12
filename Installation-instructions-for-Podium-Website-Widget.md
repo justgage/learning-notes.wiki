@@ -4,20 +4,11 @@
 
 ## Step 1: Obtain a `<script>` from us.
 
-In order to put the Podium's Web Chat on your website, add the code below on every page where you'd like to display the Podium Chat Widget.
-
-```diff
-<script src="https://connect.podium.com/widget.js"
-   id="podium-widget"
--   data-api-token="YOUR_API_TOKEN_GOES HERE">
-</script>
-```
-
-We've highlighted this line because the API token is required to have the widget show up on the page. We generally give you this script, latter it will be accessible from the settings page in Podium.
+We'll give you a `<script>` tag. If you don't have this, just ask ✋.
 
 ## Step 2: Place script on every page you want WebChat to show
 
-Copy and paste it right before the closing`</body>` tag.
+Copy and paste it right before the closing `</body>` tag.
 
 #### Pro Tip
 
