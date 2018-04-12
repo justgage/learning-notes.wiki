@@ -26,7 +26,8 @@ Numbers should have an icon next to them and become clickable like so:
 
 ![image](https://user-images.githubusercontent.com/164033/38442772-9e23e340-39a6-11e8-8661-f342bb72c018.png)
 
+# Things that can go wrong
 
-# Questions 🤔 
+## Number wrapping breaks your website.
+Sometimes the number wrapping can break things. We can turn this off on our end. If you want to launch the widget from your own button [see our other page](https://github.com/justgage/learning-notes/wiki/Launching-Podium-WebChat-from-a-custom-button)
 
-Any questions or feedback can be sent to gage@podium.com
