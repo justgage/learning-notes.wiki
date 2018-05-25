@@ -1,5 +1,3 @@
-# Podium WebChat Installation Instructions
-
 ## Step 1: Obtain a `<script>` from us.
 
 We'll give you a `<script>` tag. If you don't have this, just ask ✋.
