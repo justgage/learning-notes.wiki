@@ -1,5 +1,3 @@
-![podium logo](https://www.podium.com/wp-content/uploads/2018/05/podium-logo-dark-large.png)
-
 # Podium WebChat Installation Instructions
 
 ## Step 1: Obtain a `<script>` from us.
