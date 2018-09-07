@@ -1,4 +1,3 @@
-![https://www.podium.com/wp-content/uploads/2015/11/podium-mobile-logo.png](https://www.podium.com/wp-content/uploads/2015/11/podium-mobile-logo.png)
 
 # Launching WebChat with a custom button
 
